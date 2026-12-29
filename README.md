@@ -50,6 +50,10 @@ Check it:
 claude plugin validate "C:\Users\Your Property Angel\claude\aadd-plugin"
 ```
 
+## Licence
+
+The plugin code (`commands/`, `.claude-plugin/`, this README) is MIT licensed; see `LICENSE`. The files in `prompts/` are the AADD toolkit as supplied, and keep whatever terms their author set.
+
 ## Limits
 
 - The toolkit is a set of prompts, so the plugin cannot enforce its approval gates in code. It relies on the command's instructions and on Claude Code's normal permission prompts for writes.
