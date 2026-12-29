@@ -1,0 +1,8 @@
+{
+  "name": "aadd",
+  "version": "1.0.0",
+  "description": "AADD toolkit: assesses a project's AI-assisted development documents and runs the master prompt's modes (ASSESS, AUDIT, DESIGN, GENERATE, UPDATE, REVIEW, FULL) on the project you are in. Writes only after you approve a batch.",
+  "author": {
+    "name": "AADD toolkit owner"
+  }
+}

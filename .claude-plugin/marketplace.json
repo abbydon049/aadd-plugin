@@ -1,0 +1,13 @@
+{
+  "name": "aadd-marketplace",
+  "owner": {
+    "name": "AADD toolkit owner"
+  },
+  "plugins": [
+    {
+      "name": "aadd",
+      "source": "./",
+      "description": "AADD toolkit: assesses a project's AI-assisted development documents and runs its modes on the project you are in. Writes only after approval."
+    }
+  ]
+}
