@@ -30,7 +30,7 @@ Modes: ASSESS, AUDIT, DESIGN, GENERATE, UPDATE, REVIEW, FULL. No mode means ASSE
 Once the repository is public, run these in Claude Code on any device:
 
 ```text
-/plugin marketplace add <owner>/<repo>
+/plugin marketplace add abbydon049/aadd-plugin
 /plugin install aadd@aadd-marketplace
 ```
 
